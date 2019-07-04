@@ -7,7 +7,7 @@ TODO:
 
 ## Testing SpineML / Python / ROS integration
 ### Native install
-1. Copy the contents of the `examples/bindings` folder from the MammalBot download to your Namespace root folder - by default this is `/usr/local/SystemML/Namespace`
+1. Copy the contents of the `bindings` folder from the MammalBot repo to your Namespace root folder - by default this is `/usr/local/SystemML/Namespace`
 2. Open SpineCreator and load the `bindings_examples.proj` model. You should see a very simple model with two single neurons and nothing else
 3. To run the model:
 	* Open a terminal and run `roscore` to start the ROS core 
