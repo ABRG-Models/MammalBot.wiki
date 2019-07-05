@@ -5,6 +5,7 @@
 * external.xsl
 * Creating BRAHMS components
 * ROSpy
+* Naming conventions, best practices
 # Model execution
 ## TODO
 
