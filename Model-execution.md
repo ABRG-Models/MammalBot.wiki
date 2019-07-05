@@ -23,4 +23,4 @@ TODO:
     
 ### Docker install
 (Pending)
-`docker-compose run spineml bash`
+`docker exec -it mammalbot_roscore ./ros_entrypoint.sh bash` to open Bash prompt in ROS image to monitor ROS output
