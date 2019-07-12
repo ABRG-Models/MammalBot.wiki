@@ -6,6 +6,7 @@
 * Creating BRAHMS components
 * ROSpy
 * Naming conventions, best practices
+* Dev on host machine by setting ROS_MASTER_URI to point to mammalbot
 # Model execution
 ## TODO
 
