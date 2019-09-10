@@ -13,7 +13,7 @@ There are two paths to getting set up:
 ## Docker
 Installing and configuring multiple interreliant software packages can be a time-consuming project in itself, so the MammalBot repo includes a Docker Compose file that will launch a stack of Docker containers with preconfigured versions of all necessary software. **This is the recommended method for setting up MammalBot in most circumstances.**
 
-This should work on any version of Linux but won't work on Macs, as [xhyve](https://github.com/machyve/xhyve) (on which Docker for Mac is built) [doesn't support GPU passthrough](https://github.com/machyve/xhyve/issues/108) required for Gazebo's 3D rendering.
+This should work on any version of Linux but won't work on macOS, as [xhyve](https://github.com/machyve/xhyve) (on which Docker for Mac is built) [doesn't support GPU passthrough](https://github.com/machyve/xhyve/issues/108) required for Gazebo's 3D rendering.
 
 ### Installation
 1. [Install Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/) and [Docker Compose](https://docs.docker.com/compose/install/), ideally following the [post-install instructions](https://docs.docker.com/install/linux/linux-postinstall/) to avoid running Docker as root
